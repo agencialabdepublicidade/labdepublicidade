@@ -74,7 +74,7 @@
       border: 1px solid rgba(241,228,207,.45); background-color: var(--ink);
       box-shadow: 13px 14px 0 var(--pink);
     }
-    .cover-photo { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; filter: grayscale(1) contrast(1.12) brightness(.83); }
+    .cover > .embedded-photo { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; filter: grayscale(1) contrast(1.12) brightness(.83); }
     .cover::before {
       content: ""; position: absolute; z-index: -1; width: 30%; height: 94%; right: 8%; top: 3%;
       background: rgba(237,23,100,.74); clip-path: polygon(14% 0, 100% 7%, 86% 100%, 0 91%); transform: rotate(-5deg); mix-blend-mode: screen;
@@ -147,7 +147,7 @@
       position: relative; min-height: 395px; overflow: hidden; isolation: isolate; display: grid; place-items: center;
       background-color: var(--ink);
     }
-    .feature-photo { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 44% center; filter: grayscale(1) contrast(1.18) brightness(.74); }
+    .feature-art > .embedded-photo { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 44% center; filter: grayscale(1) contrast(1.18) brightness(.74); }
     .feature-art::before { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(115deg, transparent 35%, rgba(237,23,100,.7) 35.4% 47%, transparent 47.4%); mix-blend-mode: screen; }
     .feature-art::after { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; opacity: .28; background-image: radial-gradient(rgba(241,228,207,.8) .75px, transparent 1px); background-size: 6px 6px; mix-blend-mode: screen; }
     .window { position: relative; z-index: 1; width: 66%; min-height: 52%; display: grid; place-items: center; border: 7px solid var(--paper); background: rgba(9,9,9,.66); box-shadow: 12px 12px 0 var(--pink); transform: rotate(-5deg); }
