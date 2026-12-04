@@ -123,16 +123,16 @@
     .method-photo::after { content: ""; position: absolute; right: -10px; bottom: -10px; z-index: -1; width: 50%; height: 50%; background: var(--pink); }
     .method-photo .embedded-photo { display: block; width: 100%; aspect-ratio: .78; object-fit: cover; border: 4px solid var(--paper); filter: grayscale(1) contrast(1.16); }
     .method-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 30px; margin-top: 38px; border-top: 1px solid var(--line); }
-    .step { min-height: 195px; padding: 22px 15px 24px 0; border-bottom: 1px solid var(--line); background: transparent; }
+    .step { min-height: 195px; padding: 22px 15px 24px 0; border-bottom: 1px solid var(--line); background: var(--ink); transition: background-color 200ms ease, color 200ms ease; }
     .step:nth-child(3n+1), .step:nth-child(3n+2) { padding-right: 26px; border-right: 1px solid var(--line); }
-    .step:nth-child(2) { padding: 22px 20px 24px; background: var(--pink); color: var(--ink); }
-    .step-top { display: flex; justify-content: space-between; align-items: center; color: var(--pink); }
-    .step:nth-child(2) .step-top, .step:nth-child(2) h3 { color: var(--ink); }
+    .step:nth-child(2) { padding: 22px 20px 24px; }
+    .step-top { display: flex; justify-content: space-between; align-items: center; color: var(--pink); transition: color 200ms ease; }
+
     .step-num { font-family: var(--display); font-size: 2.55rem; line-height: 1; }
     .step-mark { font-family: var(--editorial); font-size: 1.35rem; font-style: italic; }
-    .step h3 { margin: 25px 0 7px; color: var(--paper); font-family: var(--display); font-size: 1.42rem; letter-spacing: .02em; text-transform: uppercase; }
-    .step p { max-width: 290px; margin: 0; color: rgba(241,228,207,.74); font-size: .84rem; }
-    .step:nth-child(2) p { color: rgba(9,9,9,.82); }
+    .step h3 { margin: 25px 0 7px; color: var(--paper); font-family: var(--display); font-size: 1.42rem; letter-spacing: .02em; text-transform: uppercase; transition: color 200ms ease; }
+    .step p { max-width: 290px; margin: 0; color: rgba(241,228,207,.74); font-size: .84rem; transition: color 200ms ease; }
+    @media (hover: hover) and (pointer: fine) { .step:hover { background: var(--pink); color: var(--ink); } .step:hover .step-top, .step:hover h3, .step:hover p { color: var(--ink); } }
     .method-note { margin: 18px 0 0; color: var(--gray); font-size: .7rem; }
     #solucoes { background: #090909; }
     #solucoes h2 { max-width: 900px; margin-bottom: 22px; }
